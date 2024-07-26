@@ -1,1 +1,3 @@
-Welcome to the xenia-manager wiki!
+Welcome to the Xenia Manager Wiki.
+
+Currently W.I.P
