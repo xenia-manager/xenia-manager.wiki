@@ -85,4 +85,4 @@
 4. In the file dialog select the .zip file that contains the save file and press "Open".
 
 <details><summary>Demonstration of uninstalling game patches file (click to expand)</summary>
-<div align="center"><img src="https://github.com/user-attachments/assets/eeabbc37-946a-4e66-955d-e5d6511cd8ad" alt="Demonstration of uninstalling game patches file"/></div></details>
+<div align="center"><img src="https://github.com/user-attachments/assets/78fda62e-7de3-45e2-8087-d470ea9cccb8" alt="Demonstration of uninstalling game patches file"/></div></details>
