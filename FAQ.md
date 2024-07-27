@@ -6,6 +6,7 @@
 - [Enabling/Disabling Game Patches](#enablingdisabling-game-patches)
 - [Uninstalling Game Patches](#uninstalling-game-patches)
 - [Importing Save Files](#importing-save-files)
+- [Exporting Save Files](#exporting-save-files)
 
 # Adding games to Xenia Manager
 
