@@ -2,6 +2,7 @@
 
 - [How to add games to Xenia Manager](#adding-games-to-xenia-manager)
 - [How to install DLCs/Title Updates](#installing-dlcstitle-updates)
+- [How to install game patches](#installing-game-patches)
 
 # Adding games to Xenia Manager
 
@@ -36,3 +37,16 @@
 
 <details><summary>Example for installing a Title Update (click to expand)</summary>
 <div align="center"><img src="https://github.com/user-attachments/assets/924e9b32-94a8-4260-b549-e33e404952d0" alt="Example for installing a Title Update"/></div></details>
+
+# Installing Game Patches
+
+1. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select "Add Game Patch" from the context menu.
+
+2. A MessageBox will pop asking you if you have the patch locally downloaded. 
+
+- If you have the patch file locally, press "Yes" and file dialog will appear, and this is where you need to select your patch file (".toml" file). 
+
+- If you don't have the patch file locally, press "No" and a new window will appear with a list of all of the supported patch files from [Xenia Canary's Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches). Select the one that fits your game version.
+
+<details><summary>Demonstration of installing a game patch (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/64a0fe8c-ece9-4823-9071-bd6a8be9e53c" alt="Demonstration of installing a game patch"/></div></details>
