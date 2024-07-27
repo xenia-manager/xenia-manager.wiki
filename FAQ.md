@@ -5,6 +5,7 @@
 - [Installing Game Patches](#installing-game-patches)
 - [Enabling/Disabling Game Patches](#enablingdisabling-game-patches)
 - [Uninstalling Game Patches](#uninstalling-game-patches)
+- [Importing Save Files](#importing-save-files)
 
 # Adding games to Xenia Manager
 
@@ -66,7 +67,22 @@
 
 # Uninstalling Game Patches
 
-1. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select "Remove Game Patch" from the context menu to delete the game patch file.
+1. In Xenia Manager, right-click on the box art of the game. Select "Remove Game Patch" from the context menu to delete the game patch file.
+
+<details><summary>Demonstration of uninstalling game patches file (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/eeabbc37-946a-4e66-955d-e5d6511cd8ad" alt="Demonstration of uninstalling game patches file"/></div></details>
+
+# Importing Save Files
+
+**NOTE:** The save file must be in a .zip file and it must follow this structure `[TitleID]\00000001\[Save Content]` (This is how Xenia Manager exports the saves)
+
+1. In Xenia Manager, right-click on the box art of the game. Select "Show Installed Content" from the context menu. This will open a new window.
+
+2. Make sure that in the ComboBox left of the button "Open Folder" it says "Saved Game". It will show 2 more buttons on the bottom of the window.
+
+3. Click on the "Import" button. This will open file dialog.
+
+4. In the file dialog select the .zip file that contains the save file and press "Open".
 
 <details><summary>Demonstration of uninstalling game patches file (click to expand)</summary>
 <div align="center"><img src="https://github.com/user-attachments/assets/eeabbc37-946a-4e66-955d-e5d6511cd8ad" alt="Demonstration of uninstalling game patches file"/></div></details>
