@@ -1,8 +1,10 @@
 # Table of Contents
 
-- [How to add games to Xenia Manager](#adding-games-to-xenia-manager)
-- [How to install DLCs/Title Updates](#installing-dlcstitle-updates)
-- [How to install game patches](#installing-game-patches)
+- [Adding games to Xenia Manager](#adding-games-to-xenia-manager)
+- [Installing DLCs/Title Updates](#installing-dlcstitle-updates)
+- [Installing Game Patches](#installing-game-patches)
+- [Enabling/Disabling Game Patches](#enablingdisabling-game-patches)
+- [Uninstalling Game Patches](#uninstalling-game-patches)
 
 # Adding games to Xenia Manager
 
@@ -40,7 +42,7 @@
 
 # Installing Game Patches
 
-1. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select "Add Game Patch" from the context menu.
+1. In Xenia Manager, right-click on the box art of the game. Select "Add Game Patch" from the context menu.
 
 2. A MessageBox will pop asking you if you have the patch locally downloaded. 
 
@@ -48,5 +50,23 @@
 
 - If you don't have the patch file locally, press "No" and a new window will appear with a list of all of the supported patch files from [Xenia Canary's Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches). Select the one that fits your game version.
 
-<details><summary>Demonstration of installing a game patch (click to expand)</summary>
+<details><summary>Demonstration of installing a game patch file (click to expand)</summary>
 <div align="center"><img src="https://github.com/user-attachments/assets/64a0fe8c-ece9-4823-9071-bd6a8be9e53c" alt="Demonstration of installing a game patch"/></div></details>
+
+# Enabling/Disabling Game Patches
+
+1. In Xenia Manager, right-click on the box art of the game. Select "Patch Settings" from the context menu.
+
+2. A new window will appear, showing all of the patches that are in the installed Game Patches .toml file. You can hover over the patch name to read it's description (if it has it) and you can enable or disable it.
+
+3. Pressing the "Exit" button ("X" in the top right corner) will save all of the changes done to the patch file.
+
+<details><summary>Demonstration of enabling/disabling game patches (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/77b1767b-1e2d-4fe1-9af1-095393353c46" alt="Demonstration of enabling/disabling game patches"/></div></details>
+
+# Uninstalling Game Patches
+
+1. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select "Remove Game Patch" from the context menu to delete the game patch file.
+
+<details><summary>Demonstration of uninstalling game patches file (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/eeabbc37-946a-4e66-955d-e5d6511cd8ad" alt="Demonstration of uninstalling game patches file"/></div></details>
