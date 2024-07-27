@@ -21,3 +21,11 @@
 
 <details><summary>Example Image of a Title Update file (click to expand)</summary>
 <div align="center"><img src="https://github.com/user-attachments/assets/cc5fb601-fe87-4f3f-bb3c-f787506bbee7" alt="Example Image of a Title Update file"/></div></details>
+
+3. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select "Install Content" from the context menu. This action will open a file dialog where you can choose the DLC or Title Update files you wish to install. You can select multiple files if they are located in the same directory. After you selected all of the files you want to install, press "Open". A new window will pop and it will list all of the files names you selected. You can select them and remove them using the "Remove" button or if you want to continue you press "Confirm". After waiting, you will see a MessageBox appear that will show you what you installed.
+
+<details><summary>Example for installing DLCs (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/580561ce-afde-437f-83b6-b33cc840f750" alt="Example for installing DLCs"/></div></details>
+
+<details><summary>Example for installing a Title Update (click to expand)</summary>
+<div align="center"><img src="https://github.com/user-attachments/assets/924e9b32-94a8-4260-b549-e33e404952d0" alt="Example for installing a Title Update"/></div></details>
