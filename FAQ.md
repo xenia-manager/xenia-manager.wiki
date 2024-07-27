@@ -75,7 +75,7 @@
 
 # Importing Save Files
 
-**NOTE:** The save file must be in a .zip file and it must follow this structure `[TitleID]\00000001\[Save Content]` (This is how Xenia Manager exports the saves)
+**NOTE:** The save file must be in a .zip file and it must follow this structure `[TitleID]\00000001\[Save Content]` (This is the structure used by [Xenia Canary's game saves repository](https://github.com/xenia-canary/game-saves))
 
 1. In Xenia Manager, right-click on the box art of the game. Select "Show Installed Content" from the context menu. This will open a new window.
 
