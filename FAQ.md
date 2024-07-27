@@ -12,4 +12,5 @@
 1. Identify what the Game Title ID is. This can be done by hovering over the box art of the game
 
 <details><summary>Image (click to expand)</summary>
-![Xenia Manager TitleID Lookup](https://github.com/user-attachments/assets/5c7797bc-b0c5-4d6d-8f2d-d8b4f8a0ebdb)</details>
+<img src="https://github.com/user-attachments/assets/5c7797bc-b0c5-4d6d-8f2d-d8b4f8a0ebdb" alt="My Image" />
+</details>
