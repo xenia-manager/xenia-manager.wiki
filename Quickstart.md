@@ -11,3 +11,5 @@
 1. Download the latest [Xenia Manager release](https://github.com/xenia-manager/xenia-manager/releases/latest/) 
 2. Extract the zip and make sure Xenia Manager is in it's own folder (This is because it will create some files that are necessary for it to work like config.JSON, folder for storing game icons etc.)
 3. Run Xenia Manager and install the version of Xenia you want (Xenia Canary is recommended)
+
+Now that you installed Xenia Manager, you can head over to the [FAQ](https://github.com/xenia-manager/xenia-manager/wiki/FAQ) page to learn how to use it.
