@@ -86,3 +86,13 @@
 
 <details><summary>Demonstration of uninstalling game patches file (click to expand)</summary>
 <div align="center"><img src="https://github.com/user-attachments/assets/78fda62e-7de3-45e2-8087-d470ea9cccb8" alt="Demonstration of uninstalling game patches file"/></div></details>
+
+# Exporting Save Files
+
+1. In Xenia Manager, right-click on the box art of the game. Select "Show Installed Content" from the context menu. This will open a new window.
+
+2. Make sure that in the ComboBox left of the button "Open Folder" it says "Saved Game". It will show 2 more buttons on the bottom of the window.
+
+3. If you wish to only export 1 file from the "Saved Game" folder, then just select it and then click on the "Export" button, otherwise just click the "Export" button.
+
+**NOTE:** This will export the save file onto the Desktop with a name like this: `[DateTime] - [Game Title] Save File.zip`. Exporting follows the folder structure that was already defined in the importing section.
