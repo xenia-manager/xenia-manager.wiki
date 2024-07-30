@@ -12,7 +12,7 @@
 
 1. In Xenia Manager, press the "Add Game" button. This will open FileDialog where you select the game that you want to add. You can select multiple files if they are in the same directory. Depending on the game, the game can be in a GoD format, .ISO format or already extracted game where the user selects the .xex file (usually named "default.xex"). My recommendation is to have the game extracted and just add the .xex file.
 
-2. After adding the game, Xenia Manager will launch the game through the selected version of Xenia and try to parse game ID and it's title. Afterwards it will open a new window where user will need to select it's game from multiple sources of games (Default being "Xbox Marketplace"). This is necessary to download the right box art for the game. If the game doesn't show up, select a different source.
+2. After adding the game, Xenia Manager will launch the game through the selected version of Xenia and try to parse game ID and it's title. Afterwards it will open a new window where user will need to select it's game from multiple sources of games (Default being "Xbox Marketplace"). This is necessary to download the right box art for the game. If the game doesn't show up, select a different source. If the game title isn't found, it will say "Not Found". You can delete that text and type in your own game name.
 
 3. Once you select the game from the "Select Game" window, after waiting for a bit, the game will be added to Xenia Manager.
 
