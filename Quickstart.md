@@ -1,7 +1,7 @@
 # Requirements
 ## Xenia Manager Requirements
 * Windows 10 or higher
-* Microsoft .NET 8 Desktop Runtime. [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.6-windows-x64-installer) or [x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.6-windows-x86-installer)
+* [Microsoft .NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 
 ## Xenia Requirements
 * Make sure your system meets the [recommended system requirements](https://github.com/xenia-canary/xenia-canary/wiki/Quickstart#system-requirements) needed for Xenia to run (This is not a guarantee for good performance)
