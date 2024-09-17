@@ -13,3 +13,5 @@
 3. Run Xenia Manager and install the version of Xenia you want (Xenia Canary is recommended)
 
 Now that you installed Xenia Manager, you can head over to the [FAQ](https://github.com/xenia-manager/xenia-manager/wiki/FAQ) page to learn how to use it.
+
+For Linux check out this [tutorial](https://www.youtube.com/watch?v=qkizbKDlAaY) made by [Jov's Gaming Lounge](https://www.youtube.com/@jovsgaminglounge). Do note that Linux isn't officially supported, but I'm trying to use things that should work under Wine/Proton.
