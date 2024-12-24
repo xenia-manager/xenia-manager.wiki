@@ -24,15 +24,15 @@
 1. Identify what the Game `titleid` is. This can be done by Right Clicking on game's box art and clicking on the option `Game Details`. This will open new window showing game's `titleid` and `mediaid`. 
 
 <details><summary>Example Image of looking up the Game Title ID (click to expand)</summary>
-<div align="center"><img src="Screenshots/2 - Looking up game&apos;s TitleId and MediaId.gif" alt="Game Title ID" /></div></details>
+<div align="center"><img src="./Screenshots/2 - Looking up game&apos;s TitleId and MediaId.gif" alt="Game Title ID" /></div></details>
 
 2. Locate your DLC/Title Update that you want to install.
 
 <details><summary>Example Image of a DLC file (click to expand)</summary>
-<div align="center"><img src="Screenshots/2 - Example of downloadable content.png" alt="Example Image of a DLC file"/></div></details>
+<div align="center"><img src="./Screenshots/2 - Example of downloadable content.png" alt="Example Image of a DLC file"/></div></details>
 
 <details><summary>Example Image of a Title Update file (click to expand)</summary>
-<div align="center"><img src="Screenshots/2 - Example of title update.png" alt="Example Image of a Title Update file"/></div></details>
+<div align="center"><img src="./Screenshots/2 - Example of title update.png" alt="Example Image of a Title Update file"/></div></details>
 
 3. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select `Content` from the context menu and then in the submenu click on `Install DLC/Updates`. This will open a new window. To install locally stored `DLCs/Title Updates`, click on the "Explorer" icon that is located next to the "Confirm" button. This will open file dialog where you can choose the DLC or Title Update files you wish to install. You can select multiple files if they are located in the same directory. After you selected all of the files you want to install, press "Open".
 
@@ -41,7 +41,7 @@
 **NOTE**: It is **HIGHLY RECOMMENDED** that you install only 1 title update as multiple can have negative effects.
 
 <details><summary>Example for installing DLCs (click to expand)</summary>
-<div align="center"><img src="Screenshots/3 - Example of installing Title Update.gif" alt="Example for installing DLCs"/></div></details>
+<div align="center"><img src="./Screenshots/3 - Example of installing Title Update.gif" alt="Example for installing DLCs"/></div></details>
 
 # Installing Game Patches
 
@@ -54,7 +54,7 @@
     - If you don't have the patch file locally, press `Download Patches` and a new window will appear with a list of all of the supported patch files from [Xenia Canary's Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches). Select the one that fits your game version.
 
 <details><summary>Demonstration of installing a game patch file (click to expand)</summary>
-<div align="center"><img src="Screenshots/4 - Installing game patches.gif" alt="Demonstration of installing a game patch"/></div></details>
+<div align="center"><img src="./Screenshots/4 - Installing game patches.gif" alt="Demonstration of installing a game patch"/></div></details>
 
 # Enabling/Disabling Game Patches
 
@@ -65,7 +65,7 @@
 3. Pressing the "Exit" button ("X" in the top right corner) will save all of the changes done to the patch file.
 
 <details><summary>Demonstration of enabling/disabling game patches (click to expand)</summary>
-<div align="center"><img src="Screenshots/5 - Managing game patches.gif" alt="Demonstration of enabling/disabling game patches"/></div></details>
+<div align="center"><img src="./Screenshots/5 - Managing game patches.gif" alt="Demonstration of enabling/disabling game patches"/></div></details>
 
 # Uninstalling Game Patches
 
@@ -93,7 +93,7 @@
 5. In the file dialog select the .zip file that contains the save file and press "Open".
 
 <details><summary>Demonstration of importing save files (click to expand)</summary>
-<div align="center"><img src="Screenshots/6 - Importing save files.gif" alt="Demonstration of uninstalling game patches file"/></div></details>
+<div align="center"><img src="./Screenshots/6 - Importing save files.gif" alt="Demonstration of uninstalling game patches file"/></div></details>
 
 # Exporting Save Files
 
