@@ -17,7 +17,7 @@
 3. Once you select the game from the "Select Game" window, after waiting for a bit, the game will be added to Xenia Manager. This step is optional and can be skipped by having the option `Automatic Game Detection and Selection` option enabled (Can be found in Xenia Manager Settings).
 
 <details><summary>Demonstration of adding a game to Xenia Manager (click to expand)</summary>
-<div align="center"><img src="Screenshots/1 - Adding games to Xenia Manager.gif" alt="Demonstration of adding a game to Xenia Manager" /></div></details>
+<div align="center"><img src="./Screenshots/1 - Adding games to Xenia Manager.gif" alt="Demonstration of adding a game to Xenia Manager" /></div></details>
 
 # Installing DLCs/Title Updates
 
