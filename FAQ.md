@@ -1,106 +1,153 @@
 # Table of Contents
 
-- [Adding games to Xenia Manager](#adding-games-to-xenia-manager)
-- [Installing DLCs/Title Updates](#installing-dlcstitle-updates)
+- [Adding Games to Xenia Manager](#adding-games-to-xenia-manager)
+- [Adding Folder filled with games](#adding-folder-filled-with-games)
 - [Installing Game Patches](#installing-game-patches)
-- [Enabling/Disabling Game Patches](#enablingdisabling-game-patches)
+- [Enabling or Disabling Game Patches](#enabling-or-disabling-game-patches)
 - [Uninstalling Game Patches](#uninstalling-game-patches)
 - [Importing Save Files](#importing-save-files)
 - [Exporting Save Files](#exporting-save-files)
 
-# Adding games to Xenia Manager
+---
 
-1. In Xenia Manager, press the "+" button. This will open FileDialog where you select the game that you want to add. You can select multiple files if they are in the same directory. Depending on the game, the game can be in a GoD format, .ISO format or already extracted game where the user selects the .xex file (usually named "default.xex"). My recommendation is to have the game extracted and just add the .xex file.
+# Adding Games to Xenia Manager
 
-2. After adding the game, Xenia Manager will launch the game through the selected version of Xenia and try to parse game ID and it's title. Afterwards it will open a new window where user will need to select it's game from multiple sources of games (Default being "Xbox Marketplace"). This is necessary to download the right box art for the game. If the game doesn't show up, select a different source. If the game title isn't found, Xenia Manager will ask you if you want to search for the game yourself or add the game using "default" artwork which you can later change.
+1. In **Xenia Manager**, click the **"+"** button.  
+   This opens a file dialog where you can select one or more game files from the same directory. Supported formats include:
+   - **GoD** (Games on Demand)
+   - **.ISO**
+   - **Extracted games** (select the `default.xex` file)
 
-3. Once you select the game from the "Select Game" window, after waiting for a bit, the game will be added to Xenia Manager. This step is optional and can be skipped by having the option `Automatic Game Detection and Selection` option enabled (Can be found in Xenia Manager Settings).
+   > **Tip:** Extracted games are recommended. Just add the `default.xex` file.
 
-<details><summary>Demonstration of adding a game to Xenia Manager (click to expand)</summary>
-<div align="center"><img src="./Screenshots/1 - Adding games to Xenia Manager.gif" alt="Demonstration of adding a game to Xenia Manager" /></div></details>
+2. Xenia Manager will attempt to parse the game ID and title, then fetch artwork (cover, icon, etc.).  
+   - If the game is not found in the [database](https://github.com/xenia-manager/Database), you can search manually or use a default artwork (which can be changed later).
+   - The game will then appear in your Game Library.
 
-# Installing DLCs/Title Updates
+<details>
+<summary>Demonstration: Adding a Game (click to expand)</summary>
+<div align="center"><img src="./Screenshots/1. Adding games to Xenia Manager.gif" alt="Adding a game to Xenia Manager" /></div>
+</details>
 
-1. Identify what the Game `titleid` is. This can be done by Right Clicking on game's box art and clicking on the option `Game Details`. This will open new window showing game's `titleid` and `mediaid`. 
+---
 
-<details><summary>Example Image of looking up the Game Title ID (click to expand)</summary>
-<div align="center"><img src="./Screenshots/2 - Looking up game&apos;s TitleId and MediaId.gif" alt="Game Title ID" /></div></details>
+# Adding Folder filled with games
 
-2. Locate your DLC/Title Update that you want to install.
+1. **Folder Structure:**  
+   Ensure your game folders follow one of these supported structures:
 
-<details><summary>Example Image of a DLC file (click to expand)</summary>
-<div align="center"><img src="./Screenshots/2 - Example of downloadable content.png" alt="Example Image of a DLC file"/></div></details>
+   ```
+   games folder/
+     ├─ Game 1 (Extracted)/
+     │    └─ default.xex
+     ├─ Game 2 (ISO)/
+     │    └─ game2.iso
+     ├─ Game 3 (STFS)/
+     │    └─ game3 (File)
+     └─ Game 4 (GoD)/
+          ├─ game4.data/
+          └─ game4 (File)
+   ```
 
-<details><summary>Example Image of a Title Update file (click to expand)</summary>
-<div align="center"><img src="./Screenshots/2 - Example of title update.png" alt="Example Image of a Title Update file"/></div></details>
+<details>
+<summary>Examples of Supported Game Folders (click to expand)</summary>
 
-3. In Xenia Manager, right-click on the box art of the game for which you want to install DLC or a Title Update. Select `Content` from the context menu and then in the submenu click on `Install DLC/Updates`. This will open a new window. To install locally stored `DLCs/Title Updates`, click on the "Explorer" icon that is located next to the "Confirm" button. This will open file dialog where you can choose the DLC or Title Update files you wish to install. You can select multiple files if they are located in the same directory. After you selected all of the files you want to install, press "Open".
+- **Extracted Game:**  
+  <img src="./Screenshots/2. Demonstration of extracted game.png" alt="Extracted game" />
 
-4. As you start adding DLCs and Title Updates, they will show in the list in the `Install Content` window. If you want to remove any, just select them and press the "Remove" button. Once you are happy with everything, click on `Confirm` button and let Xenia Manager install content for you.
+- **ISO Format:**  
+  <img src="./Screenshots/3. Demonstration of game folder (ISO Format).png" alt="ISO format" />
 
-**NOTE**: It is **HIGHLY RECOMMENDED** that you install only 1 title update as multiple can have negative effects.
+- **STFS Format:**  
+  <img src="./Screenshots/4. Demonstration of downloadable game folder (STFS Format).png" alt="STFS format" />
 
-<details><summary>Example for installing DLCs (click to expand)</summary>
-<div align="center"><img src="./Screenshots/3 - Example of installing Title Update.gif" alt="Example for installing DLCs"/></div></details>
+- **GoD Format:**  
+  <img src="./Screenshots/5. Demonstration of game folder (GoD Format).png" alt="GoD format" />
+
+</details>
+
+2. In **Xenia Manager**, click the **"Folder"** button.  
+   Select the folder containing your games and wait for Xenia Manager to scan it.  
+   All detected games will appear in your Game Library.
+
+---
 
 # Installing Game Patches
 
-1. In Xenia Manager, right-click on the box art of the game. Select `Patches` from the context menu.
+1. Right-click the game in Xenia Manager and select **Patches**.
 
-2. A sub context menu will show and you have 2 options:
+2. Choose one of the following:
+   - **Install Patches:**  
+     If you have a patch file (`.toml`), select it in the file dialog.
+   - **Download Patches:**  
+     Browse and select a patch from the [Xenia Canary Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches) that matches your game version.
 
-    - If you have the patch file locally, press `Install Patches` and file dialog will appear, and this is where you need to select your patch file (".toml" file). 
+<details>
+<summary>Demonstration: Installing a Game Patch (click to expand)</summary>
+<div align="center"><img src="./Screenshots/6. Installing game patches.gif" alt="Installing a game patch"/></div>
+</details>
 
-    - If you don't have the patch file locally, press `Download Patches` and a new window will appear with a list of all of the supported patch files from [Xenia Canary's Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches). Select the one that fits your game version.
+---
 
-<details><summary>Demonstration of installing a game patch file (click to expand)</summary>
-<div align="center"><img src="./Screenshots/4 - Installing game patches.gif" alt="Demonstration of installing a game patch"/></div></details>
+# Enabling or Disabling Game Patches
 
-# Enabling/Disabling Game Patches
+1. Right-click the game’s box art, select **Patches**, then **Configure Patches**.
 
-1. In Xenia Manager, right-click on the box art of the game. Select `Patches` from the context menu and then click on `Manage Patches`.
+2. In the new window, you’ll see all installed patches for the game.  
+   - Hover over a patch name to see its description (if available).
+   - Enable or disable patches as needed.
 
-2. A new window will appear, showing all of the patches that are in the installed Game Patches .toml file. You can hover over the patch name to read it's description (if it has it) and you can enable or disable it.
+3. Click the **Exit** button (top right) to save your changes.
 
-3. Pressing the "Exit" button ("X" in the top right corner) will save all of the changes done to the patch file.
+<details>
+<summary>Demonstration: Enabling/Disabling Patches (click to expand)</summary>
+<div align="center"><img src="./Screenshots/7. Managing game patches.gif" alt="Enabling/disabling game patches"/></div>
+</details>
 
-<details><summary>Demonstration of enabling/disabling game patches (click to expand)</summary>
-<div align="center"><img src="./Screenshots/5 - Managing game patches.gif" alt="Demonstration of enabling/disabling game patches"/></div></details>
+---
 
 # Uninstalling Game Patches
 
-1. In Xenia Manager, right-click on the box art of the game. Select `Patches` from the context menu and then click on the `Remove Patches` option in the sub context menu.
+1. Right-click the game’s box art, select **Patches**, then **Remove Patches**.
+
+---
 
 # Importing Save Files
 
-**NOTE:** The save file must be in a .zip file and it must follow this structure  (This is the structure used by [Xenia Canary's game saves repository](https://github.com/xenia-canary/game-saves))
+> **Note:** The save file must be a `.zip` archive following this structure (used by [Xenia Canary's game saves repository](https://github.com/xenia-canary/game-saves)):
 
-- `[TitleID]`
-    - `00000001`
-        - `[Save Content]`
-    - `Headers (Optional)`
-        - `00000001`
-            - `[Header files]`
+```
+[TitleID]/
+  ├─ 00000001/
+  │    └─ [Save Content]
+  └─ Headers (Optional)/
+       └─ 00000001/
+            └─ [Header files]
+```
 
-1. In Xenia Manager, right-click on the box art of the game. Select `Content` from the context menu and then `View Installed Content`. This will open a new window.
+1. Right-click the game’s box art, select **Content** > **View Installed Content**.
 
-2. Make sure that in the ComboBox left of the button `Open Folder` it says `Saved Game`. It will show 2 more buttons on the bottom of the window.
+2. In the new window, ensure the left ComboBox is set to **Saved Game**.
 
-3. Choose your Xenia profile based on it's `XUID`.
+3. Select your Xenia profile by **XUID**.
 
-4. Click on the `Import` button. This will open file dialog.
+4. Click **Import** and select your `.zip` save file.
 
-5. In the file dialog select the .zip file that contains the save file and press "Open".
+<details>
+<summary>Demonstration: Importing Save Files (click to expand)</summary>
+<div align="center"><img src="./Screenshots/8. Importing save files.gif" alt="Importing save files"/></div>
+</details>
 
-<details><summary>Demonstration of importing save files (click to expand)</summary>
-<div align="center"><img src="./Screenshots/6 - Importing save files.gif" alt="Demonstration of uninstalling game patches file"/></div></details>
+---
 
 # Exporting Save Files
 
-1. In Xenia Manager, right-click on the box art of the game. Select `Content` from the context menu and then `View Installed Content`. This will open a new window.
+1. Right-click the game’s box art, select **Content** > **View Installed Content**.
 
-2. Make sure that in the ComboBox left of the button `Open Folder` it says `Saved Game`. It will show 2 more buttons on the bottom of the window.
+2. Ensure the left ComboBox is set to **Saved Game**.
 
-3. Choose what profile you want to export the save from and press on the `Export` button.
+3. Select the profile to export from and click **Export**.
 
-**NOTE:** This will export the save file onto the Desktop with a name like this: `[DateTime] - [Game Title] Save File.zip`. Exporting follows the folder structure that was already defined in the importing section.
+> **Note:** The exported save will be placed on your Desktop, named:  
+> `[DateTime] - [Game Title] Save File.zip`  
+> The exported structure matches the import format.

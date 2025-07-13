@@ -1,7 +1,7 @@
 # Requirements
 ## Xenia Manager Requirements
 * Windows 10 or higher
-* [Microsoft .NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* [Microsoft .NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
 ## Xenia Requirements
 * Make sure your system meets the [recommended system requirements](https://github.com/xenia-canary/xenia-canary/wiki/Quickstart#system-requirements) needed for Xenia to run (This is not a guarantee for good performance)
@@ -14,4 +14,4 @@
 
 Now that you installed Xenia Manager, you can head over to the [FAQ](https://github.com/xenia-manager/xenia-manager/wiki/FAQ) page to learn how to use it.
 
-For Linux check out this [tutorial](https://www.youtube.com/watch?v=qkizbKDlAaY) made by [Jov's Gaming Lounge](https://www.youtube.com/@jovsgaminglounge). Do note that Linux isn't officially supported, but I'm trying to use things that should work under Wine/Proton.
+For Linux check out this [tutorial](https://www.youtube.com/watch?v=qkizbKDlAaY) made by [Jov's Gaming Lounge](https://www.youtube.com/@jovsgaminglounge). Do note that Linux isn't officially supported. There might be a official Linux build in the future, but for now only Windows is officially supported.
