@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [Migrating from Xenia Manager v2 to v3](#migrating-xenia-content-from-xenia-manager-v2-to-v3)
+- [Migrating Xenia Content from Xenia Manager v2 to v3](#migrating-xenia-content-from-xenia-manager-v2-to-v3)
 - [Adding Games to Xenia Manager](#adding-games-to-xenia-manager)
 - [Adding Folder filled with games](#adding-folder-filled-with-games)
 - [Installing Game Patches](#installing-game-patches)
