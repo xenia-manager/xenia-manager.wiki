@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [Migrating from Xenia Manager v2 to v3](#migrating-from-xenia-manager-v2-to-v3)
 - [Adding Games to Xenia Manager](#adding-games-to-xenia-manager)
 - [Adding Folder filled with games](#adding-folder-filled-with-games)
 - [Installing Game Patches](#installing-game-patches)
@@ -7,7 +8,51 @@
 - [Uninstalling Game Patches](#uninstalling-game-patches)
 - [Importing Save Files](#importing-save-files)
 - [Exporting Save Files](#exporting-save-files)
-- [Migrating from Xenia Manager v2 to v3](#migrating-from-xenia-manager-v2-to-v3)
+
+---
+
+# Migrating Xenia Content from Xenia Manager v2 to v3
+
+Before migrating, ensure all your Xenia Emulator versions are already installed in Xenia Manager v3.  
+If the `Unified Content Folder` option is enabled, any duplicate Downloadable Content or Title Updates will be overwritten during migration.  
+This can sometimes lead to corrupted Title Updates or Downloadable Content.  
+If you encounter issues, try disabling this option and migrating again.
+
+### Automated Migration
+
+1. Download the [Migration Tool](https://nightly.link/xenia-manager/Tools/workflows/migrationtool-builder/main/MigrationTool.zip) and run it.  
+   **Note:** This tool requires the [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) to be installed.
+
+2. When launched, the `Migration Tool` will prompt you to select:
+   - The Xenia Manager v2 executable (`XeniaManager.DesktopApp.exe`)
+   - The Xenia Manager v3 executable (`XeniaManager.exe`)
+
+   Once selected, the tool will display a list of available migration options.
+
+3. Choose from the following:
+   - **1-3**: Migrate content for individual emulator versions
+   - **4**: Migrate all emulator version content folders from v2 to v3 in one go
+
+This process helps ensure your existing content is smoothly transferred to Xenia Manager v3.
+
+### Manual Migration
+
+If you prefer to migrate manually without using the tool or you had issues with the `Migration Tool`, follow these steps:
+
+1. Open the Xenia Manager v2 installation folder and navigate to `Emulators`.
+
+2. Inside, choose the specific emulator version folder containing the content you want to migrate.
+
+3. Within the selected version folder, locate the `content` folder.
+
+4. Copy the entire `content` folder to the corresponding path in Xenia Manager v3:
+   ```
+   Xenia Manager v3 folder/Emulators/(same emulator version)/
+   ```
+
+5. If prompted to overwrite files, proceed carefully—especially if the `Unified Content Folder` option is enabled in v3.
+
+Manual migration gives you more control and may help avoid content duplication or corruption issues.
 
 ---
 
@@ -150,50 +195,5 @@
 > **Note:** The exported save will be placed on your Desktop, named:  
 > `[DateTime] - [Game Title] Save File.zip`  
 > The exported structure matches the import format.
-
----
-
-## Migrating Xenia Content from Xenia Manager v2 to v3
-
-Before migrating, ensure all your Xenia Emulator versions are already installed in Xenia Manager v3.  
-If the `Unified Content Folder` option is enabled, any duplicate Downloadable Content or Title Updates will be overwritten during migration.  
-This can sometimes lead to corrupted Title Updates or Downloadable Content.  
-If you encounter issues, try disabling this option and migrating again.
-
-### Automated Migration
-
-1. Download the [Migration Tool](https://nightly.link/xenia-manager/Tools/workflows/migrationtool-builder/main/MigrationTool.zip) and run it.  
-   **Note:** This tool requires the [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) to be installed.
-
-2. When launched, the `Migration Tool` will prompt you to select:
-   - The Xenia Manager v2 executable (`XeniaManager.DesktopApp.exe`)
-   - The Xenia Manager v3 executable (`XeniaManager.exe`)
-
-   Once selected, the tool will display a list of available migration options.
-
-3. Choose from the following:
-   - **1-3**: Migrate content for individual emulator versions
-   - **4**: Migrate all emulator version content folders from v2 to v3 in one go
-
-This process helps ensure your existing content is smoothly transferred to Xenia Manager v3.
-
-### Manual Migration
-
-If you prefer to migrate manually without using the tool or you had issues with the `Migration Tool`, follow these steps:
-
-1. Open the Xenia Manager v2 installation folder and navigate to `Emulators`.
-
-2. Inside, choose the specific emulator version folder containing the content you want to migrate.
-
-3. Within the selected version folder, locate the `content` folder.
-
-4. Copy the entire `content` folder to the corresponding path in Xenia Manager v3:
-   ```
-   Xenia Manager v3 folder/Emulators/(same emulator version)/
-   ```
-
-5. If prompted to overwrite files, proceed carefully—especially if the `Unified Content Folder` option is enabled in v3.
-
-Manual migration gives you more control and may help avoid content duplication or corruption issues.
 
 ---
