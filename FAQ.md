@@ -165,7 +165,7 @@ If you encounter issues, try disabling this option and migrating again.
 1. Download the [Migration Tool](https://nightly.link/xenia-manager/Tools/workflows/migrationtool-builder/main/MigrationTool.zip) and run it.  
    **Note:** This tool requires the [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) to be installed.
 
-2. When launched, the Migration Tool will prompt you to select:
+2. When launched, the `Migration Tool` will prompt you to select:
    - The Xenia Manager v2 executable (`XeniaManager.DesktopApp.exe`)
    - The Xenia Manager v3 executable (`XeniaManager.exe`)
 
