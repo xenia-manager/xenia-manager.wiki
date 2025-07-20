@@ -49,6 +49,10 @@ If you prefer to migrate manually without using the tool or you had issues with 
    ```
    Xenia Manager v3 folder/Emulators/(same emulator version)/
    ```
+   NOTE: If you have `Unified Content Folder` option enabled, you need to transfer all of the files in the `content` folder to:
+   ```
+   Xenia Manager v3 folder/Emulators/Content
+   ```
 
 5. If prompted to overwrite files, proceed carefully—especially if the `Unified Content Folder` option is enabled in v3.
 
