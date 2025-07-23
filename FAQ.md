@@ -2,7 +2,7 @@
 
 - [Migrating Xenia Content from Xenia Manager v2 to v3](#migrating-xenia-content-from-xenia-manager-v2-to-v3)
 - [Adding Games to Xenia Manager](#adding-games-to-xenia-manager)
-- [Adding Folder filled with games](#adding-folder-filled-with-games)
+- [Adding a Folder Filled with Games](#adding-a-folder-filled-with-games)
 - [Installing Game Patches](#installing-game-patches)
 - [Enabling or Disabling Game Patches](#enabling-or-disabling-game-patches)
 - [Uninstalling Game Patches](#uninstalling-game-patches)
@@ -23,7 +23,7 @@ If you encounter issues, try disabling this option and migrating again.
 1. Download the [Migration Tool](https://nightly.link/xenia-manager/tools/workflows/migrationtool-builder/main/MigrationTool.zip) and run it.  
    **Note:** This tool requires the [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) to be installed.
 
-2. When launched, the `Migration Tool` will prompt you to select:
+2. When launched, the Migration Tool will prompt you to select:
    - The Xenia Manager v2 executable (`XeniaManager.DesktopApp.exe`)
    - The Xenia Manager v3 executable (`XeniaManager.exe`)
 
@@ -37,7 +37,7 @@ This process helps ensure your existing content is smoothly transferred to Xenia
 
 ### Manual Migration
 
-If you prefer to migrate manually without using the tool or you had issues with the `Migration Tool`, follow these steps:
+If you prefer to migrate manually without using the tool or you had issues with the Migration Tool, follow these steps:
 
 1. Open the Xenia Manager v2 installation folder and navigate to `Emulators`.
 
@@ -49,7 +49,7 @@ If you prefer to migrate manually without using the tool or you had issues with 
    ```
    Xenia Manager v3 folder/Emulators/(same emulator version)/
    ```
-   NOTE: If you have `Unified Content Folder` option enabled, you need to transfer all of the files in the `content` folder to:
+   **Note:** If you have the `Unified Content Folder` option enabled, transfer all files from the `content` folder to:
    ```
    Xenia Manager v3 folder/Emulators/Content
    ```
@@ -71,7 +71,7 @@ Manual migration gives you more control and may help avoid content duplication o
    > **Tip:** Extracted games are recommended. Just add the `default.xex` file.
 
 2. Xenia Manager will attempt to parse the game ID and title, then fetch artwork (cover, icon, etc.).  
-   - If the game is not found in the [database](https://github.com/xenia-manager/Database), you can search manually or use a default artwork (which can be changed later).
+   - If the game is not found in the [database](https://github.com/xenia-manager/Database), you can search manually or use the default artwork (which can be changed later).
    - The game will then appear in your Game Library.
 
 <details>
@@ -81,7 +81,7 @@ Manual migration gives you more control and may help avoid content duplication o
 
 ---
 
-# Adding Folder filled with games
+# Adding a Folder Filled with Games
 
 1. **Folder Structure:**  
    Ensure your game folders follow one of these supported structures:
@@ -188,6 +188,8 @@ Manual migration gives you more control and may help avoid content duplication o
 <div align="center"><img src="./Screenshots/8. Importing save files.gif" alt="Importing save files"/></div>
 </details>
 
+---
+
 # Exporting Save Files
 
 1. Right-click the game’s box art, select **Content** > **View Installed Content**.
@@ -199,5 +201,3 @@ Manual migration gives you more control and may help avoid content duplication o
 > **Note:** The exported save will be placed on your Desktop, named:  
 > `[DateTime] - [Game Title] Save File.zip`  
 > The exported structure matches the import format.
-
----
