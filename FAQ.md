@@ -71,7 +71,7 @@ Manual migration gives you more control and may help avoid content duplication o
    > **Tip:** Extracted games are recommended. Just add the `default.xex` file.
 
 2. Xenia Manager will attempt to parse the game ID and title, then fetch artwork (cover, icon, etc.).  
-   - If the game is not found in the [database](https://github.com/xenia-manager/Database), you can search manually or use the default artwork (which can be changed later).
+   - If the game is not found in the [database](https://github.com/xenia-manager/x360db), you can search manually or use the default artwork (which can be changed later).
    - The game will then appear in your Game Library.
 
 <details>
