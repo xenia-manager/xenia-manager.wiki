@@ -4,8 +4,8 @@
 
 **Xenia Manager**
 - Windows 10 or higher  
-- Microsoft .NET 9 Desktop Runtime (x64)  
-- Visual C++ Redistributable  
+- [Microsoft .NET 9 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)  
+- [Visual C++ Redistributable](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/)  
 
 **Xenia**
 - System should meet [Xenia's recommended requirements](https://xenia.jp/) (good performance is not guaranteed).  
