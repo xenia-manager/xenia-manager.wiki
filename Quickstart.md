@@ -41,7 +41,7 @@
 
 ## **4. Set Up Your Game Library**
 1. Create a `Games` folder.  
-2. Install games into **subfolders** inside this directory.  
+2. Add games inside this directory.  
    - See: [How to Add Games](https://github.com/xenia-manager/xenia-manager/wiki/FAQ#adding-games-to-xenia-manager).  
 
 ---
