@@ -1,6 +1,5 @@
 # Table of Contents
 
-- [Migrating Xenia Content from Xenia Manager v2 to v3](#migrating-xenia-content-from-xenia-manager-v2-to-v3)
 - [Adding Games to Xenia Manager](#adding-games-to-xenia-manager)
 - [Adding a Folder Filled with Games](#adding-a-folder-filled-with-games)
 - [Installing Game Patches](#installing-game-patches)
@@ -8,163 +7,82 @@
 - [Uninstalling Game Patches](#uninstalling-game-patches)
 - [Importing Save Files](#importing-save-files)
 - [Exporting Save Files](#exporting-save-files)
-
----
-
-# Migrating Xenia Content from Xenia Manager v2 to v3
-
-Before migrating, ensure all your Xenia Emulator versions are already installed in Xenia Manager v3.  
-If the `Unified Content Folder` option is enabled, any duplicate Downloadable Content or Title Updates will be overwritten during migration.  
-This can sometimes lead to corrupted Title Updates or Downloadable Content.  
-If you encounter issues, try disabling this option and migrating again.
-
-### Automated Migration
-
-1. Download the [Migration Tool](https://nightly.link/xenia-manager/tools/workflows/migrationtool-builder/main/MigrationTool.zip) and run it.  
-   **Note:** This tool requires the [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) to be installed.
-
-2. When launched, the Migration Tool will prompt you to select:
-   - The Xenia Manager v2 executable (`XeniaManager.DesktopApp.exe`)
-   - The Xenia Manager v3 executable (`XeniaManager.exe`)
-
-   Once selected, the tool will display a list of available migration options.
-
-3. Choose from the following:
-   - **1-3**: Migrate content for individual emulator versions
-   - **4**: Migrate all emulator version content folders from v2 to v3 in one go
-
-This process helps ensure your existing content is smoothly transferred to Xenia Manager v3.
-
-### Manual Migration
-
-If you prefer to migrate manually without using the tool or you had issues with the Migration Tool, follow these steps:
-
-1. Open the Xenia Manager v2 installation folder and navigate to `Emulators`.
-
-2. Inside, choose the specific emulator version folder containing the content you want to migrate.
-
-3. Within the selected version folder, locate the `content` folder.
-
-4. Copy the entire `content` folder to the corresponding path in Xenia Manager v3:
-   ```
-   Xenia Manager v3 folder/Emulators/(same emulator version)/
-   ```
-   **Note:** If you have the `Unified Content Folder` option enabled, transfer all files from the `content` folder to:
-   ```
-   Xenia Manager v3 folder/Emulators/Content
-   ```
-
-5. If prompted to overwrite files, proceed carefully—especially if the `Unified Content Folder` option is enabled in v3.
-
-Manual migration gives you more control and may help avoid content duplication or corruption issues.
+- [Managing Xenia Versions](#managing-xenia-versions)
+- [Configuring Xenia Settings](#configuring-xenia-settings)
+- [Applying Optimized Settings](#applying-optimized-settings)
+- [Creating and Managing Xbox Profiles](#creating-and-managing-xbox-profiles)
+- [Installing DLC and Title Updates](#installing-dlc-and-title-updates)
+- [Viewing Installed Game Content](#viewing-installed-game-content)
+- [Creating Shortcuts](#creating-shortcuts)
+- [Configuring Mousehook Controls](#configuring-mousehook-controls)
+- [Editing Game Details](#editing-game-details)
+- [Changing the Application Theme](#changing-the-application-theme)
+- [Changing the Application Language](#changing-the-application-language)
+- [Enabling or Disabling the Loading Screen](#enabling-or-disabling-the-loading-screen)
+- [Understanding Compatibility Ratings](#understanding-compatibility-ratings)
+- [Enabling or Disabling Automatic Update checks](#enabling-or-disabling-automatic-update-checks)
+- [Enabling Unified Content Across Xenia Versions](#enabling-unified-content-across-xenia-versions)
+- [Automatic Save Backup on Game Exit](#automatic-save-backup-on-game-exit)
+- [Exporting Shortcuts for All Games](#exporting-shortcuts-for-all-games)
+- [Updating Compatibility Ratings](#updating-compatibility-ratings)
+- [Customizing the Library Grid View](#customizing-the-library-grid-view)
+- [Troubleshooting](#troubleshooting)
 
 ---
 
 # Adding Games to Xenia Manager
 
-1. In **Xenia Manager**, click the **"+"** button.  
-   This opens a file dialog where you can select one or more game files from the same directory. Supported formats include:
-   - **GoD** (Games on Demand)
+1. In **Xenia Manager**, go to the **Library** page and click the **":"** (More Vertical) button in the top-right corner.
+2. Select **Add Game** from the menu.
+3. This opens a file dialog where you can select one or more game files from the same directory. Supported formats include:
    - **.ISO**
    - **Extracted games** (select the `default.xex` file)
+   - **ZAR Format** (only supported when "Parse Game Details with Xenia" is enabled in Settings)
 
    > **Tip:** Extracted games are recommended. Just add the `default.xex` file.
 
-2. Xenia Manager will attempt to parse the game ID and title, then fetch artwork (cover, icon, etc.).  
-   - If the game is not found in the [database](https://github.com/xenia-manager/x360db), you can search manually or use the default artwork (which can be changed later).
-   - The game will then appear in your Game Library.
-
-<details>
-<summary>Demonstration: Adding a Game (click to expand)</summary>
-<div align="center"><img src="./Screenshots/1. Adding games to Xenia Manager.gif" alt="Adding a game to Xenia Manager" /></div>
-</details>
+4. If you have multiple Xenia versions installed, Xenia Manager will ask which version to use for the new game(s).
+5. Xenia Manager will attempt to parse the game ID and title, then fetch artwork (cover, icon, etc.).
 
 ---
 
 # Adding a Folder Filled with Games
 
-1. **Folder Structure:**  
-   Ensure your game folders follow one of these supported structures:
-
-   ```
-   games folder/
-     ├─ Game 1 (Extracted)/
-     │    └─ default.xex
-     ├─ Game 2 (ISO)/
-     │    └─ game2.iso
-     ├─ Game 3 (STFS)/
-     │    └─ game3 (File)
-     └─ Game 4 (GoD)/
-          ├─ game4.data/
-          └─ game4 (File)
-   ```
-
-<details>
-<summary>Examples of Supported Game Folders (click to expand)</summary>
-
-- **Extracted Game:**  
-  <img src="./Screenshots/2. Demonstration of extracted game.png" alt="Extracted game" />
-
-- **ISO Format:**  
-  <img src="./Screenshots/3. Demonstration of game folder (ISO Format).png" alt="ISO format" />
-
-- **STFS Format:**  
-  <img src="./Screenshots/4. Demonstration of downloadable game folder (STFS Format).png" alt="STFS format" />
-
-- **GoD Format:**  
-  <img src="./Screenshots/5. Demonstration of game folder (GoD Format).png" alt="GoD format" />
-
-</details>
-
-2. In **Xenia Manager**, click the **"Folder"** button.  
-   Select the folder containing your games and wait for Xenia Manager to scan it.  
-   All detected games will appear in your Game Library.
+1. In **Xenia Manager**, click the **":"** button and then **Scan Directory**.
+2. Select the folder containing your games and wait for Xenia Manager to scan it.
+3. All detected games will appear in your Game Library.
 
 ---
 
 # Installing Game Patches
 
 1. Right-click the game in Xenia Manager and select **Patches**.
-
-2. Choose one of the following:
-   - **Install Patches:**  
-     If you have a patch file (`.toml`), select it in the file dialog.
-   - **Download Patches:**  
-     Browse and select a patch from the [Xenia Canary Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches) that matches your game version.
-
-<details>
-<summary>Demonstration: Installing a Game Patch (click to expand)</summary>
-<div align="center"><img src="./Screenshots/6. Installing game patches.gif" alt="Installing a game patch"/></div>
-</details>
+2. If no patches are installed, you will see:
+   - **Download:** Browse and select a patch from the [Xenia Canary Game Patches repository](https://github.com/xenia-canary/game-patches/tree/main/patches) or [Xenia Netplay Game Patches repository](https://github.com/AdrianCassar/Xenia-WebServices/tree/main/patches) that matches your game version.
+   - **Install Local:** If you have a patch file (`.patch.toml`), select it in the file dialog.
 
 ---
 
 # Enabling or Disabling Game Patches
 
-1. Right-click the game’s box art, select **Patches**, then **Configure Patches**.
+1. Right-click the game, select **Patches**, then **Configure**.
 
-2. In the new window, you’ll see all installed patches for the game.  
-   - Hover over a patch name to see its description (if available).
-   - Enable or disable patches as needed.
+2. In the patch configuration window, you'll see all installed patches for the game.
+   - Toggle patches on or off as needed.
 
-3. Click the **Exit** button (top right) to save your changes.
-
-<details>
-<summary>Demonstration: Enabling/Disabling Patches (click to expand)</summary>
-<div align="center"><img src="./Screenshots/7. Managing game patches.gif" alt="Enabling/disabling game patches"/></div>
-</details>
+3. Click the **Save** button to save your changes.
 
 ---
 
 # Uninstalling Game Patches
 
-1. Right-click the game’s box art, select **Patches**, then **Remove Patches**.
+1. Right-click the game, select **Patches**, then **Remove**.
 
 ---
 
 # Importing Save Files
 
-> **Note:** The save file must be a `.zip` archive following this structure (used by [Xenia Canary's game saves repository](https://github.com/xenia-canary/game-saves)):
+> **Note:** The save file must be a `.zip` or `.xsave` archive following this structure (used by [Xenia Canary's game saves repository](https://github.com/xenia-canary/game-saves)):
 
 ```
 [TitleID]/
@@ -175,29 +93,407 @@ Manual migration gives you more control and may help avoid content duplication o
             └─ [Header files]
 ```
 
-1. Right-click the game’s box art, select **Content** > **View Installed Content**.
+1. Right-click the game, select **Content** > **View Installed Content**.
 
-2. In the new window, ensure the left ComboBox is set to **Saved Game**.
+2. In the Content Viewer window, ensure the first dropdown is set to **Saved Game**.
 
 3. Select your Xenia profile by **XUID**.
 
-4. Click **Import** and select your `.zip` save file.
+4. Right-click in the file list and select **Import Saves**.
 
-<details>
-<summary>Demonstration: Importing Save Files (click to expand)</summary>
-<div align="center"><img src="./Screenshots/8. Importing save files.gif" alt="Importing save files"/></div>
-</details>
+5. Select the save file and let Xenia Manager import it.
 
 ---
 
 # Exporting Save Files
 
-1. Right-click the game’s box art, select **Content** > **View Installed Content**.
+1. Right-click the game, select **Content** > **View Installed Content**.
 
-2. Ensure the left ComboBox is set to **Saved Game**.
+2. In the Content Viewer window, ensure the first dropdown is set to **Saved Game**.
 
-3. Select the profile to export from and click **Export**.
+3. Select your Xenia profile by **XUID**.
 
-> **Note:** The exported save will be placed on your Desktop, named:  
-> `[DateTime] - [Game Title] Save File.zip`  
-> The exported structure matches the import format.
+4. Select the save entry you want to export and click **Export**. A dialog will open where you choose the destination and filename for the exported save.
+
+---
+
+# Managing Xenia Versions
+
+## Installing a Xenia Version
+
+1. Navigate to the **Manage** page from the navigation sidebar.
+2. Under **Emulator Management**, find the Xenia version you want (Canary, Netplay, or Mousehook).
+3. Click **Install** and wait for the download and setup to complete.
+
+> **Note:** Netplay has a **Nightly Build** toggle switch in its header. Enable it to receive nightly builds instead of stable releases.
+
+## Updating a Xenia Version
+
+- If an update is available, the version card will show an **Update** button.
+- If no update is pending, click **Check for Updates** to manually check.
+
+## Uninstalling a Xenia Version
+
+1. On the **Manage** page, find the installed Xenia version.
+2. Click **Uninstall** to remove it. This will delete the emulator files, games that used that Xenia version and (if `Unified Content Folder` option is not enabled) content for that Xenia version.
+
+## Redownload All Xenia Versions
+
+If any Xenia versions are installed, a **Redownload Xenia** button appears on the Manage page. This re-downloads installed Xenia version from scratch.
+
+## Exporting Logs
+
+If any Xenia versions are installed, an **Export Logs** button appears on the Manage page for gathering logs for bug reports.
+
+## Updating the SDL Database
+
+The **Update SDL Database** button on the Manage page updates the SDL database used by Xenia for controller support.
+
+## Redownloading Mousehook Bindings
+
+When Xenia Mousehook is installed, a **Redownload Mousehook Bindings** button appears to refresh the default key bindings file.
+
+## Assigning a Xenia Version to a Game
+
+1. Right-click a game and select **Edit Game** > **Information**.
+2. In the Game Details editor, find the **Xenia Version** dropdown.
+3. Select the desired installed Xenia version (Canary, Mousehook, Netplay) or choose **Custom** to browse for a custom Xenia executable.
+4. Save your changes.
+
+---
+
+# Configuring Xenia Settings
+
+## Default Settings
+
+1. Navigate to the **Xenia Settings** page from the main navigation sidebar.
+2. At the top, select a configuration file from the dropdown (each installed Xenia version has its own config).
+3. Adjust settings in the structured config editor.
+4. Available buttons:
+   - **Reset Settings** — Restore the config to default values.
+   - **Optimize Settings** — Apply community-recommended settings (only for game-specific configs).
+   - **Open In Editor** — Open the raw TOML file in your system's default text editor.
+   - **Save** — Write changes to disk.
+
+## Per-Game Configuration
+
+There are two ways to edit a game's config:
+
+**Method A:** Right-click a game > **Edit Game** > **Settings** — opens the config editor directly for that game's configuration file.
+
+**Method B:** Go to the **Xenia Settings** page and select the game's config file from the dropdown at the top.
+
+> **Tip:** Per-game configs override the global emulator config when launching that specific game.
+
+---
+
+# Applying Optimized Settings
+
+Optimized settings are community-recommended configurations for specific games. These settings tend to fix bugs with games and possibly improve performance.
+
+## For a Single Game
+
+1. Go to the **Xenia Settings** page and select a **game-specific config** from the dropdown (not an emulator-level config).
+2. Click the **Optimize Settings** button.
+3. Review the recommended settings in the dialog and confirm to apply them.
+
+## For All Games
+
+1. On the **Library** page, click the **":"** button.
+2. Select **Optimize Game Settings**.
+3. This will iterate through all games in your library and apply optimized settings from the database where available.
+
+> **Note:** Optimized settings are starting points. You may still need to tweak settings for your specific hardware.
+
+---
+
+# Creating and Managing Xbox Profiles
+
+Xenia uses Xbox 360 profiles (accounts) to manage save data and game progress. Profiles are managed globally from the **Manage** page.
+
+## Opening Profile Management
+
+1. Navigate to the **Manage** page.
+2. Under **Content Management**, click **Manage Profiles**.
+3. If you have multiple Xenia versions installed, you will be prompted to choose which version's profiles to manage.
+
+## Creating a New Profile
+
+1. In the Manage Profiles dialog, click **Create Profile**.
+2. Enter a **Gamertag** for your profile.
+3. The profile will be created and assigned a unique **XUID** (Xbox User ID).
+
+## Editing a Profile
+
+1. In the Manage Profiles dialog, select the profile you want to edit.
+2. Modify the gamertag or other profile information.
+3. Click **Save**.
+
+## Exporting a Profile
+
+1. In the Manage Profiles dialog, select the profile.
+2. Click **Export**.
+3. Choose a location and filename for the exported profile `.xaccount`.
+4. The export can optionally include save data for selected games.
+
+## Importing a Profile
+
+1. In the Manage Profiles dialog, click **Import**.
+2. Select the profile `.xaccount` file.
+3. The profile will be imported and become available for use.
+
+## Deleting a Profile
+
+1. In the Manage Profiles dialog, select the profile.
+2. Click **Delete**.
+3. Confirm the deletion. **Warning:** This will permanently remove the profile and its associated save data.
+
+---
+
+# Installing DLC and Title Updates
+
+DLC and Title Updates are installed globally from the **Manage** page.
+
+1. Navigate to the **Manage** page.
+2. Under **Content Management**, click **Install Content**.
+3. If you have multiple Xenia versions installed, you will be prompted to choose which version to install content for.
+4. In the file dialog, select the STFS package file containing the DLC or Title Update.
+5. Xenia Manager will parse the file metadata and install it to the correct content location.
+
+> **Note:** DLC and Title Updates must be compatible with your game's region and version.
+
+---
+
+# Viewing Installed Game Content
+
+1. Right-click a game and select **Content** > **View Installed Content**.
+2. In the Content Viewer, use the dropdowns to filter by **Content Type** (Saved Game, Achievements, Title Updates and Marketplace Content) and **Profile (XUID)**.
+3. The list will display all matching content entries.
+4. From here you can also:
+   - **Import Saves** — Right-click in the list and select **Import Saves**.
+   - **Export Saves** — Select a save entry and click **Export**.
+
+---
+
+# Creating Shortcuts
+
+Shortcuts are created via the per-game right-click menu.
+
+1. Right-click a game and select **Create Shortcut**.
+2. Choose one of the following:
+   - **Desktop** — Creates a Windows `.lnk` shortcut on your desktop using the game's icon.
+   - **Steam** — Adds the game as a non-Steam title in your Steam library, using box art as the cover image and background art as the hero image.
+
+> **Tip:** After creating a Steam shortcut, (if running) **Steam** will be restarted for the shortcut and artwork to appear properly.
+
+---
+
+# Configuring Mousehook Controls
+
+> **Note:** This option is only available for games assigned to the **Mousehook** version of Xenia.
+
+1. Right-click a game and select **Edit Game** > **Mousehook Controls**.
+2. The Mousehook Controls Editor will open, showing all current key bindings.
+3. Use the section selector to switch between binding groups.
+4. Click **Add Entry** to create a new binding.
+5. Use the **Detect Input** button to automatically capture a key press or mouse click.
+6. Click **Save** to write the bindings file.
+
+---
+
+# Editing Game Details
+
+1. Right-click a game and select **Edit Game** > **Information**.
+2. The Game Details editor will open where you can modify:
+   - **Game Title**
+   - **Artwork Images**
+   - **Xenia Version** (assign which emulator version to use)
+   - **Custom Xenia Path** (when "Custom" is selected as the Xenia version)
+3. Save your changes when done.
+
+---
+
+# Changing the Application Theme
+
+1. Navigate to the **Settings** page from the navigation sidebar.
+2. Expand the **UI Settings** section.
+3. Change the **Theme** dropdown between **Light** and **Dark**.
+4. The theme applies immediately.
+
+---
+
+# Changing the Application Language
+
+1. Navigate to the **Settings** page from the navigation sidebar.
+2. Expand the **UI Settings** section.
+3. Change the **Language** dropdown to your preferred language.
+4. The interface will update to the selected language.
+
+Currently supported languages:
+
+- **English** (default)
+- **Croatian**
+
+> **Note:** Untranslated strings will fall back to English. If you'd like to help translate, see the [Translation Guide](https://github.com/xenia-manager/xenia-manager/blob/main/TRANSLATIONS.md).
+
+---
+
+# Enabling or Disabling the Loading Screen
+
+1. Navigate to the **Settings** page from the navigation sidebar.
+2. Expand the **UI Settings** section.
+3. Toggle the **Loading Screen** option.
+4. When enabled, a loading screen overlay with progress indication will appear when launching games.
+
+---
+
+# Understanding Compatibility Ratings
+
+Xenia Manager displays compatibility ratings sourced from the Xenia compatibility database. These ratings indicate how well a game runs on the emulator:
+
+| Rating         | Description                                                                       |
+| -------------- | --------------------------------------------------------------------------------- |
+| **Unknown**    | No compatibility data has been submitted for this game.                           |
+| **Unplayable** | The game crashes, freezes, or otherwise cannot be played.                         |
+| **Loads**      | The game reaches the main menu or intro but cannot progress to actual gameplay.   |
+| **Gameplay**   | The game is playable but has significant graphical, audio, or performance issues. |
+| **Playable**   | The game is fully playable with only minor or no issues.                          |
+
+---
+
+# Enabling or Disabling Automatic Update checks
+
+## Xenia Manager Updates
+
+1. Navigate to the **Settings** page.
+2. Under **General Settings**, toggle **Check for Updates on Startup**.
+
+## Xenia Emulator Updates
+
+On the **Manage** page, each installed Xenia version has an **Update** button (when an update is available) or a **Check for Updates** button to manually check.
+
+---
+
+# Enabling Unified Content Across Xenia Versions
+
+If you use multiple Xenia versions, you can unify their content folders so saves, profiles, and DLC are shared across all versions.
+
+1. Navigate to the **Manage** page.
+2. Under **Content Management**, find the **Unified Content Folder** toggle.
+3. Enable it. You will be prompted to select a "main" Xenia version to unify content from.
+4. Turn it off to reverse the operation and separate content folders again.
+
+> **Warning:** This toggle requires **Administrator privileges** (runs as admin). Back up your content before enabling, especially if you have existing data in multiple Xenia content folders.
+
+---
+
+# Automatic Save Backup on Game Exit
+
+Xenia Manager can automatically back up your save files every time you exit a game.
+
+1. Navigate to the **Manage** page.
+2. Under **Content Management**, find the **Automatic Save Backup** toggle.
+3. Enable it.
+4. Use the dropdown below to select which **profile (gamertag)** to use for backups.
+5. Save backups will be stored in the `Backup/` folder.
+
+> **Tip:** You can quickly open the backup folder from the game's right-click menu: **Content** > **Open Save Backup**.
+
+---
+
+# Exporting Shortcuts for All Games
+
+1. On the **Library** page, click the **":"** button.
+2. Select **Export Shortcuts**.
+3. This will generate shortcuts for all games in your library at once.
+
+> **Note:** This option is only available on Windows.
+
+---
+
+# Updating Compatibility Ratings
+
+1. On the **Library** page, click the **":"** button.
+2. Select **Update Compatibility Ratings**.
+3. Xenia Manager will fetch the latest compatibility data from the compatibility database and update the ratings for all games in your library.
+
+---
+
+# Customizing the Library Grid View
+
+1. On the **Library** page, click the **":"** button.
+2. Select **Edit Grid View** to toggle the following display options:
+   - **Game Title** — Show/hide game titles on cards.
+   - **Compatibility Rating** — Show/hide compatibility badges.
+   - **Double Click Launch** — Enable/disable double-clicking a game card to launch it.
+
+---
+
+# Troubleshooting
+
+## Xenia Manager Won't Start
+
+- Ensure you have the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) installed.
+- Ensure you have the [Visual C++ Redistributable](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/) installed.
+- Check the `Logs/` folder for error logs that may indicate the cause.
+
+## Game Won't Launch
+
+- Verify that at least one Xenia version is installed on the **Manage** page.
+- Try switching the game to a different Xenia version (right-click > **Edit Game** > **Information** > change Xenia Version).
+- Check if the game file path is still valid (file may have been moved or renamed).
+- Review Xenia's output log for specific error messages.
+
+## No Artwork/Default Artwork Showing
+
+- Check your internet connection. Artwork is fetched from online databases.
+- If artwork still doesn't appear, the game may not be in the database. You can manually enter game details via right-click > **Edit Game** > **Information**.
+- Clear the image cache (`Cache/Images/`) and re-add the game.
+
+## Patches Not Applying
+
+- Verify the patch matches your game's exact version and region.
+- Check the patch hash verification status in the patch configuration window.
+- Ensure the patch file is a valid `.patch.toml` format.
+- If patches are not applying, try re-installing them
+
+## Save File Not Loading
+
+- Ensure the save file follows the correct directory structure (see [Importing Save Files](#importing-save-files)).
+- Some games require same XUID for save files, so verify the XUID of the imported save matches your profile.
+- Try importing the save into a different profile slot.
+
+## Game Library Not Loading
+
+- Check that `Config/games.json` exists and is not corrupted.
+- If the file is corrupted, restore from `Config/games.json.backup` by renaming it to `games.json`.
+- Re-scan your game directory if needed.
+
+## Performance Issues
+
+- Try applying **Optimized Settings** for the specific game (see [Applying Optimized Settings](#applying-optimized-settings)).
+- Adjust settings in the Xenia Settings editor.
+- Ensure your system meets Xenia's [recommended requirements](https://xenia.jp/).
+- Try a different Xenia version — some games perform better on Canary vs. Netplay, for example.
+
+## Xenia Config File Issues
+
+- If your config file is corrupted, you can reset it from the **Xenia Settings** page using the **Reset Settings** button.
+- You can also open the raw TOML file using **Open In Editor** to manually fix issues.
+
+## Unified Content Folder Toggle Is Disabled
+
+- The Unified Content Folder toggle requires **Administrator privileges**. Run Xenia Manager as Administrator to enable it.
+
+## Automatic Save Backup Won't Enable
+
+- You must have at least one Xbox profile created. Create a profile first on the **Manage** page > **Manage Profiles**, then enable the toggle and select the profile.
+
+## Reporting Bugs
+
+If you encounter an issue not covered here:
+
+1. Use the **Export Logs** button on the **Manage** page to gather your Xenia logs.
+2. Gather Xenia Manager logs located inside of **Logs** folder next to Xenia Manager `executable`.
+3. Note the steps to reproduce the issue.
+4. Open an issue on the [GitHub Issues page](https://github.com/xenia-manager/xenia-manager/issues) with your Xenia logs and reproduction steps.
