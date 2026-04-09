@@ -5,6 +5,7 @@
 **Xenia Manager**
 
 - Windows 10 or higher
+  - **Windows 10 Users:** If you experience issues running Xenia Manager, see [this fix](https://github.com/xenia-manager/xenia-manager/issues/331#issuecomment-3707009401). If that fix doesn't work, there is currently no known workaround. Note that Windows 10 is deprecated, so it's highly recommended to move to Windows 11 or Linux with WINE/Proton.
 - [Microsoft .NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 - [Visual C++ Redistributable](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/)
 
